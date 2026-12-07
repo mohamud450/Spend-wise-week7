@@ -1,53 +1,93 @@
-# SpendWise
+# SpendWise – Personal Budget & Expense Tracker
 
-> **Before submitting:** every line marked **[FILL IN]** must be completed with your own information. Delete this note when you are done.
+## 1. Project Description
 
-## Project Description
-SpendWise is a personal budget and expense tracker. You set a monthly budget, add expenses with a name, amount, category and date, and the dashboard instantly shows your total spent, remaining balance, spending per category and a color-coded warning as you approach or pass your budget. You can delete single expenses or clear them all. The site also includes a collapsible help section and an embedded budgeting-tip video.
+SpendWise is a personal budget and expense tracking web application designed to help users manage their finances more effectively. It provides a simple way to record expenses, organize spending, and monitor a budget.
 
-## Live Website
-**Live Netlify URL:** [FILL IN – e.g. https://spendwise-yourname.netlify.app]
+The project demonstrates how HTML, CSS, and JavaScript can work together to create an interactive and user-friendly web application.
 
-## Technologies Used
-- **HTML5** – page structure, form, table, `<details>`, `<iframe>`
-- **CSS3** – custom properties, grid and flexbox, Google Fonts (Young Serif, DM Sans), responsive layout
-- **JavaScript (vanilla)** – variables, arrays, loops, conditionals, DOM manipulation, event listeners
-- **Git & GitHub** – version control and source hosting
-- **Netlify** – hosting with continuous deployment from GitHub
+## 2. Live Application
 
-## GitHub Repository Information
-- **Repository name:** [FILL IN – e.g. spendwise]
-- **Repository URL:** [FILL IN – https://github.com/your-username/spendwise]
-- **Visibility:** Public
-- **Branch deployed:** `main`
+**Live Website:**  
+https://incomparable-crisp-207994.netlify.app/
 
-### Project structure
+## 3. GitHub Repository
+
+**Repository Name:** Spend-wise-week7
+
+**GitHub Link:**  
+https://github.com/mohamud450/Spend-wise-week7
+
+## 4. Technologies Used
+
+- **HTML5:** Provides the structure and content of the application.
+- **CSS3:** Handles the layout, styling, colors, and responsive design.
+- **JavaScript:** Adds interactivity and handles expense and budget calculations.
+- **Git and GitHub:** Used for version control and project hosting.
+- **Netlify:** Used to deploy the application and make it publicly accessible.
+
+## 5. Main Features
+
+- Personal budget and expense tracking.
+- Interactive user interface.
+- Expense and budget calculations.
+- Organized layout for displaying financial information.
+- JavaScript functionality for updating displayed information.
+
+## 6. Project Structure
+
+The project contains the following main files:
+
+```text
+Spend-wise-week7/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+└── netlify.toml
 ```
-spendwise/
-├── index.html      # page structure
-├── style.css       # all styling
-├── script.js       # application logic
-├── images/
-│   └── logo.svg    # logo and favicon
-├── netlify.toml    # Netlify settings (static site, no build)
-├── .gitignore
-└── README.md
-```
 
-## Deployment Process Summary
-1. **Checked deployment readiness** – `index.html` is in the repository root, all file paths are relative, file names use matching lowercase, and the site works with no build step.
-2. **Created a public GitHub repository** and uploaded the project files.
-3. **Connected the repository to Netlify** (Add new site → Import an existing project → GitHub) and chose the `main` branch. Build command: none. Publish directory: the repository root.
-4. **Renamed the site** in Site configuration → Change site name to [FILL IN – your chosen name], giving the URL above.
-5. **Tested continuous deployment** – changed the footer text, committed and pushed to GitHub, and confirmed that Netlify rebuilt automatically and the live site showed the change. Update made: [FILL IN – e.g. footer changed to "SpendWise – Live on Netlify"]. Commit message: [FILL IN].
-6. **Tested the live site** – checked that styles, fonts, the logo, the script (adding, deleting and clearing expenses, setting a budget) and the YouTube video all work on the live URL, on both desktop and mobile.
+## 7. Deployment Summary
 
-## Challenges Encountered During Deployment
-[FILL IN – write about problems you really met. Examples of things that commonly happen, but only keep what is true for you:]
-- [e.g. files uploaded inside a subfolder so Netlify showed "Page not found" until `index.html` was moved to the repository root]
-- [e.g. changing the site name and the new URL being "already taken"]
-- [e.g. the page not updating at first because the browser cached the old version]
-- [e.g. a file-name case mismatch such as `Style.css` vs `style.css` that works locally but fails online]
+The SpendWise application was deployed using Netlify.
 
-## Lessons Learned
-[FILL IN – in your own words, 3–4 sentences. Ideas: why Git commits matter; how continuous deployment saves time; why testing the live site matters even if it works locally; why relative paths and file-name case matter.]
+The GitHub repository contains the project source files, while Netlify hosts the live application.
+
+**Deployment platform:** Netlify
+
+**Live URL:** https://incomparable-crisp-207994.netlify.app/
+
+## 8. Continuous Deployment
+
+The project is intended to use GitHub-connected Netlify deployment so that changes pushed to the GitHub repository can trigger a new deployment.
+
+The automatic deployment process should be tested by making a visible change to the project, committing and pushing the change, and checking that the updated version appears on the live Netlify website.
+
+**Test result:** Update this section after completing and verifying the deployment test.
+
+## 9. Challenges Faced
+
+- Organizing the project files correctly.
+- Preparing the application for public deployment.
+- Connecting the GitHub repository to Netlify.
+- Configuring and checking the live deployment.
+- Understanding how updates are published to a live website.
+
+## 10. Lessons Learned
+
+Through this project, I learned how to:
+
+- Structure a web application using HTML.
+- Style a website using CSS.
+- Use JavaScript to add functionality and interactivity.
+- Organize files in a web development project.
+- Use GitHub for version control and project hosting.
+- Deploy a website using Netlify.
+- Understand the purpose of continuous deployment.
+
+## 11. Conclusion
+
+SpendWise demonstrates my practical understanding of front-end web development and deployment. The project combines HTML, CSS, and JavaScript to create a personal budgeting application and uses GitHub and Netlify to make the project publicly accessible.
+
+**Project Status:** Deployed online.
